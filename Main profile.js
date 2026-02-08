@@ -688,18 +688,18 @@ document.addEventListener('DOMContentLoaded', function() {
         
         if (!savedData.fullName) {
             // Add sample data
-            savedData.fullName = 'John Doe';
-            savedData.phone = '+1 (555) 123-4567';
-            savedData.email = 'john.doe@example.com';
-            savedData.emergencyContact = 'Jane Doe - +1 (555) 987-6543';
-            savedData.chronicDiseases = ['Hypertension', 'Type 2 Diabetes'];
+            savedData.fullName = 'Judy Fathy Eletr';
+            savedData.phone = '01280144318';
+            savedData.email = 'judye6341@gmail.com';
+            savedData.emergencyContact = 'Fathy Eletr- 01286272644';
+            savedData.chronicDiseases = [ 'Type 1 Diabetes'];
             savedData.allergies = [
-                { name: 'Penicillin', severity: 'Severe' },
-                { name: 'Peanuts', severity: 'Life-threatening' }
+                { name: '', severity: '' },
+                { name: '', severity: '' }
             ];
             savedData.medications = [
-                { name: 'Lisinopril', dosage: '10mg', timing: 'Once daily' },
-                { name: 'Metformin', dosage: '500mg', timing: 'Twice daily with meals' }
+                { name: 'Apidra', dosage: '10mg', timing: 'Once daily' },
+                { name: 'Tojou', dosage: '500mg', timing: 'Twice daily with meals' }
             ];
             savedData.doctorNotes = 'Patient is responding well to current medication regimen. Blood pressure is under control. Next checkup scheduled in 3 months.';
             
@@ -733,4 +733,5 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Call this function on first load to add sample data
     addSampleDataIfEmpty();
+
 });
